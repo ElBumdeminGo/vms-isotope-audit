@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="446"
+     viewBox="0 0 1140 446" role="img" aria-labelledby="title description"
+     font-family="Arial, Helvetica, sans-serif" fill="#132d45">
+  <title id="title">Two paths give different binding-energy changes</title>
+  <desc id="description">The VMS Particle Mechanics Math Appendix, section 11.2.2 E,
+    gives slopes for mass number A and proton number Z. Using the illustrative
+    coefficients in section 6.4, the blue path from (64, 26) through (65, 26)
+    to (65, 27) gives +14.240390 then −17.851315, totaling −3.610925 MeV.
+    The rust path through (64, 27) gives −17.313750 then +14.034613, totaling
+    −3.279137 MeV. The paths differ by 0.331788 MeV. Subtracting the endpoint
+    binding energies in section 11.2.2 D gives +12.952013 MeV.</desc>
+  <rect width="1140" height="446" fill="#fff"/>
+  <text x="32" y="43" font-size="32" font-weight="bold">Two paths give different binding-energy changes</text>
+  <text x="33" y="76" font-size="20" fill="#415b71">Printed slopes from §11.2.2 E with the illustrative coefficients from §6.4. All changes are in MeV.</text>
+  <path stroke="#c6d3de" stroke-width="1.5" d="M32 98H1108 M672 122V418"/>
+
+  <!-- The blue route increases A first. The rust route increases Z first. -->
+  <path d="M165 357H502V168" stroke="#175697" stroke-width="5" fill="none"/>
+  <path d="M165 357V168H502" stroke="#AD461E" stroke-width="5" fill="none"/>
+  <path fill="#175697" d="M325 346L347 357L325 368Z M491 270L502 248L513 270Z"/>
+  <path fill="#AD461E" d="M154 270L165 248L176 270Z M325 157L347 168L325 179Z"/>
+  <g stroke="#132d45" stroke-width="3.5" fill="#fff">
+    <circle cx="165" cy="168" r="8"/>
+    <circle cx="502" cy="357" r="8"/>
+    <circle cx="165" cy="357" r="9" fill="#132d45"/>
+    <circle cx="502" cy="168" r="9" fill="#132d45"/>
+  </g>
+  <g font-size="21">
+    <text x="165" y="141" text-anchor="middle">(64, 27)</text>
+    <text x="502" y="141" text-anchor="middle" font-weight="bold">End (65, 27)</text>
+    <text x="165" y="400" text-anchor="middle" font-weight="bold">Start (64, 26)</text>
+    <text x="502" y="400" text-anchor="middle">(65, 26)</text>
+  </g>
+  <g font-size="22" font-weight="bold">
+    <text x="334" y="144" text-anchor="middle" fill="#AD461E">+14.034613</text>
+    <text x="334" y="400" text-anchor="middle" fill="#175697">+14.240390</text>
+    <text x="140" y="270" text-anchor="end" fill="#AD461E">−17.313750</text>
+    <text x="527" y="270" fill="#175697">−17.851315</text>
+  </g>
+  <g>
+    <text x="334" y="251" text-anchor="middle" font-size="20" fill="#415b71">Path difference</text>
+    <text x="334" y="291" text-anchor="middle" font-size="32" font-weight="bold">0.331788</text>
+  </g>
+
+  <text x="704" y="143" font-size="21" font-weight="bold">Total change (MeV)</text>
+  <g fill="#175697">
+    <text x="704" y="196" font-size="22" font-weight="bold">A then Z</text>
+    <text x="1107" y="196" font-size="28" font-weight="bold" text-anchor="end">−3.610925</text>
+  </g>
+  <g fill="#AD461E">
+    <text x="704" y="248" font-size="22" font-weight="bold">Z then A</text>
+    <text x="1107" y="248" font-size="28" font-weight="bold" text-anchor="end">−3.279137</text>
+  </g>
+  <path d="M704 276H1108" stroke="#c6d3de" stroke-width="1.5"/>
+  <text x="704" y="322" font-size="22" font-weight="bold">Direct (§11.2.2 D)</text>
+  <text x="1107" y="322" font-size="28" font-weight="bold" text-anchor="end">+12.952013</text>
+  <g font-size="19" fill="#415b71">
+    <text x="704" y="372">Each point is labeled (A, Z).</text>
+    <text x="704" y="401">A counts nucleons and Z counts protons.</text>
+  </g>
+</svg>
